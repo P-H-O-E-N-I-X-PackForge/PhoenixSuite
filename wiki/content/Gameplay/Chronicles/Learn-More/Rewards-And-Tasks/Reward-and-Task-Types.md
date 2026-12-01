@@ -1,5 +1,5 @@
 ---
-title: Understanding Rewards
+title: Understanding Rewards and Tasks
 ---
 All Reward Types
 
@@ -14,3 +14,6 @@ Explain all task types (kill, collect item, craft, recipe, form gt multiblock, x
 biome, structure, checkmark, read, tag item/fluid, timer, info, energy storage, break block,
 enchant, phantasia scene/script/guide, archive entry, external trigger, screen open)
 task types with non obvious parts: recipe, location,
+
+
+

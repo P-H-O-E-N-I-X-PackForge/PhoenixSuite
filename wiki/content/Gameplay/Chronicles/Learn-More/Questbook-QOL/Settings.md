@@ -1,5 +1,5 @@
 ---
-title: Advanced QOL
+title: Settings
 ---
 The more advanced (but still useful) questbook qol.
 
