@@ -1,5 +1,8 @@
 ---
-title: Chronicles
+title: Chronicles Dev Documentation
 ---
 
-The start of gameplay facing docs for Phantasia
+Getting started as a packdev/addon dev in chronicles
+
+Check out the getting started chapter for a quick peek.
+

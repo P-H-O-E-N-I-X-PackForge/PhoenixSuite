@@ -1,0 +1,1 @@
+docs about making scenes/scripts/guides ingame/in jsons

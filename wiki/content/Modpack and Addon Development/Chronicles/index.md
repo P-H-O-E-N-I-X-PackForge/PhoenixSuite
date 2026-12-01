@@ -2,4 +2,6 @@
 title: Chronicles
 ---
 
-The start of gameplay facing docs for Phantasia
+Getting started as a packdev/addon dev in chronicles
+
+
