@@ -13,7 +13,7 @@ All under `config/phoenix_chronicles/`.
 
 | File | Use |
 | --- | --- |
-| `kjs_task_types.json` | trigger task types, see [Task types](#task-types) |
+| `kjs_task_types.json` | trigger task types, see Task Types |
 | `kjs_flags.json` | values read by the `kjs:` flag prefix |
 | `quests/<chapter>/<quest id>.snbt` | the quests themselves |
 | `chapter_prereq_defaults.snbt` | per-chapter prerequisite defaults |

@@ -92,8 +92,7 @@ Using `onCompleted`, `onConsume`, `progressString` or `dependsOnInventory` on a 
 
 ### 3. Java task class
 
-`PhoenixTaskRegistry.register(typeId, tag -> new MyTask(...))` takes a deserializer. Extend `QuestTask`, see
-[Java-only extension points](#java-only-extension-points). Lookups: `PhoenixTaskRegistry.get(typeId)`,
+`PhoenixTaskRegistry.register(typeId, tag -> new MyTask(...))` takes a deserializer. Extend `QuestTask`, see Java-only extension points. Lookups: `PhoenixTaskRegistry.get(typeId)`,
 `getEditorTypes()`, `deserialize(tag)`, `getScriptHandler(typeId)`.
 
 ## Reward types

@@ -1,10 +1,10 @@
 ---
-title: AE2 Support for Tasks
+title: AE2 Support
 ---
-Explain how to link
-Explain the limits
 
+We thought getting rid of the issue of "why do I have to take everything out of my network to complete this quest" was a good plan.
 
+Quests can see both items and fluids from your ME network either through going into your terminal or having a wireless terminal anywhere in your 
+inventory/armor slots/curios slots!
+If there is no space left in network, the excess will be put into your inventory as normal.
 
-Explain how chronicles can put item/fluid into ae2 network from reward
-Explain that chronicles can use ae2 network to complete tasks
